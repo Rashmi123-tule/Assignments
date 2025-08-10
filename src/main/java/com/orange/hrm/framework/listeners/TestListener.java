@@ -31,5 +31,6 @@ public class TestListener extends Reports implements ITestListener {
 			e.printStackTrace();
 		}
 		stopReporting();
+	
 	}
 }

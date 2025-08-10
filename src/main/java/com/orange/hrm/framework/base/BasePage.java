@@ -47,5 +47,4 @@ public class BasePage extends Reports {
 	public static void setDriver(WebDriver driver) {
 		BasePage.driver = driver;
 	}
-	
 }

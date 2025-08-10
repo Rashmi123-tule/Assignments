@@ -62,4 +62,5 @@ public class LoginPageSteps extends LoginPageElement{
 			log("ERROR","Copyright text is not as expected");
 		}
 	}
+	
 }

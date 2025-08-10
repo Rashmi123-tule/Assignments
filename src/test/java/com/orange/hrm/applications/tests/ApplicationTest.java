@@ -13,5 +13,7 @@ public class ApplicationTest extends BaseTest {
 		loginPage.verifySocialMediaLinks();
 		loginPage.verifyCopyrightText();	
 	}
+	
+	
 }
 	

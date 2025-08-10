@@ -24,4 +24,5 @@ public class BaseTest extends BasePage {
 		String [][]  data = ExcelUtil.readExcelData("TestData.xlsx", method.getName());
 		return data;
 	}
+	
 }
